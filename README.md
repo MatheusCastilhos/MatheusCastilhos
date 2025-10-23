@@ -8,7 +8,7 @@ I’ve worked on academic and collaborative projects involving **data automation
 ---
 
 ### 🧠 Tech Stack
-- **Languages:** Python · SQL · C · JavaScript · HTML/CSS  
+- **Languages:** 🐍 Python · 🧮 SQL · ⚙️ C · 🌐 JavaScript · 🎨 HTML/CSS
 - **Tools & Frameworks:** Git · FastAPI · MySQL · Django  
 - **Concepts:** Automation · Data Science · AI (LLMs, NLP) · Software Documentation
 
